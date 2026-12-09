@@ -1,0 +1,28 @@
+{
+  "name": "triumph-reimagined",
+  "version": "1.0.0",
+  "description": "Triumph Reimagined — a student digital marketing concept: Rider Radar IoT, personalised toolkits and community crowdfunding.",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emmanuelsimonchris/triumph-reimagined.git"
+  },
+  "keywords": [
+    "triumph",
+    "motorcycles",
+    "web-design",
+    "static-site"
+  ],
+  "author": "Emmanuel Simon Chris",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/emmanuelsimonchris/triumph-reimagined/issues"
+  },
+  "homepage": "https://github.com/emmanuelsimonchris/triumph-reimagined#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.1.1"
+  }
+}
